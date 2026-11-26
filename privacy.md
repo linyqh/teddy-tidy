@@ -2,13 +2,13 @@
 title: Privacy Policy
 ---
 
-# Amochiroom Privacy Policy
+# Teddy Tidy Privacy Policy
 
 [中文](#中文)
 
 Effective date: November 26, 2026
 
-Amochiroom ("the app") is developed by Yingquan Lin. This policy explains what happens to your information when you use the app.
+Teddy Tidy ("the app") is developed by Yingquan Lin. This policy explains what happens to your information when you use the app.
 
 ## We do not collect your data
 
@@ -54,7 +54,7 @@ Questions about this policy: [linyingquan@laien.io](mailto:linyingquan@laien.io)
 
 生效日期：2026 年 11 月 26 日
 
-Amochiroom（以下简称「本 App」）由 Yingquan Lin 开发。本政策说明你使用本 App 时你的信息会如何处理。
+Teddy Tidy（以下简称「本 App」）由 Yingquan Lin 开发。本政策说明你使用本 App 时你的信息会如何处理。
 
 ### 我们不收集你的数据
 

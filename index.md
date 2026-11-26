@@ -1,12 +1,12 @@
 ---
-title: Amochiroom Support
+title: Teddy Tidy Support
 ---
 
-# Amochiroom Support
+# Teddy Tidy Support
 
 [中文](#中文) · [Privacy Policy](privacy)
 
-Amochiroom is a cozy sorting puzzle for iPhone: tidy up messy rooms by putting every item into the box for its category. No ads.
+Teddy Tidy is a cozy sorting puzzle for iPhone: tidy up messy rooms by putting every item into the box for its category. No ads.
 
 ## Contact
 
@@ -30,7 +30,7 @@ Refunds are handled by Apple at [reportaproblem.apple.com](https://reportaproble
 
 ## 中文
 
-Amochiroom 是一款 iPhone 上的整理收纳益智游戏：把乱糟糟的房间收拾干净，每件物品放进对应品类的箱子。没有广告。
+Teddy Tidy 是一款 iPhone 上的整理收纳益智游戏：把乱糟糟的房间收拾干净，每件物品放进对应品类的箱子。没有广告。
 
 ### 联系我们
 
