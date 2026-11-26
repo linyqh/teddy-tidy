@@ -8,30 +8,17 @@ title: Privacy Policy
 
 Effective date: November 26, 2026
 
-Amochiroom ("the app") is developed by Yingquan Lin. This policy explains what information is collected when you use the app, by whom, and why.
+Amochiroom ("the app") is developed by Yingquan Lin. This policy explains what happens to your information when you use the app.
 
-## What we collect
+## We do not collect your data
 
-We do not run any servers. The app has no accounts and we do not collect, store or sell your personal information.
+- The app has no accounts, no ads, no analytics and no tracking.
+- The app contains no third-party SDKs.
+- We do not run any servers. We do not collect, store, share or sell any personal information.
 
 ## Data stored on your device
 
 Your game progress (levels, stars, best times, coins, boosters, hearts, daily streak, collection album) and your settings (sound, music, haptics) are saved only on your device. This data never leaves your device and is removed when you delete the app.
-
-## Advertising (Google AdMob)
-
-The app shows ads through Google AdMob. To serve and measure ads, Google may collect:
-
-- Device identifiers: the Advertising Identifier (IDFA), only if you allow tracking when iOS asks, and Apple's identifier for vendors
-- Approximate location derived from your IP address
-- Ad interactions, app performance and diagnostic data, and crash data
-
-You stay in control:
-
-- **Tracking**: iOS asks before any app may track you. You can change this at any time in iOS Settings → Privacy & Security → Tracking.
-- **Consent (EEA, UK, Switzerland and other regions that require it)**: the app asks for your consent through Google's consent form before personalized ads are shown. You can change your choice at any time in the app's Settings → Privacy Options.
-
-Learn more in [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites) and the [Google Privacy Policy](https://policies.google.com/privacy).
 
 ## In-app purchases
 
@@ -51,7 +38,7 @@ If you choose to share analytics with app developers in your device settings, Ap
 
 ## Children
 
-The app is not directed to children under 13 and we do not knowingly collect personal information from children.
+The app does not knowingly collect any information from anyone, including children under 13.
 
 ## Changes
 
@@ -67,30 +54,17 @@ Questions about this policy: [linyingquan@laien.io](mailto:linyingquan@laien.io)
 
 生效日期：2026 年 11 月 26 日
 
-Amochiroom（以下简称「本 App」）由 Yingquan Lin 开发。本政策说明你使用本 App 时会收集哪些信息、由谁收集以及用途。
+Amochiroom（以下简称「本 App」）由 Yingquan Lin 开发。本政策说明你使用本 App 时你的信息会如何处理。
 
-### 我们收集什么
+### 我们不收集你的数据
 
-我们没有任何服务器，本 App 没有账号体系，我们不收集、不存储、不出售你的个人信息。
+- 本 App 没有账号、没有广告、没有统计分析，也不跟踪你。
+- 本 App 不包含任何第三方 SDK。
+- 我们没有任何服务器，不收集、不存储、不分享、不出售任何个人信息。
 
 ### 保存在你设备上的数据
 
 游戏进度（关卡、星级、最佳用时、金币、道具、体力、每日挑战连续天数、图鉴）和设置（音效、音乐、震动）只保存在你的设备上，不会离开设备，删除 App 后随之删除。
-
-### 广告（Google AdMob）
-
-本 App 通过 Google AdMob 展示广告。为投放和衡量广告，Google 可能收集：
-
-- 设备标识符：广告标识符（IDFA，仅在 iOS 询问时你允许跟踪的情况下）和 Apple 供应商标识符
-- 根据 IP 地址推断的大致位置
-- 广告互动、App 性能与诊断数据、崩溃数据
-
-你可以随时控制：
-
-- **跟踪**：任何 App 跟踪你之前 iOS 都会先询问。你可以随时在 iOS 设置 → 隐私与安全性 → 跟踪 中修改。
-- **同意（欧洲经济区、英国、瑞士等要求征得同意的地区）**：展示个性化广告前，本 App 会通过 Google 的同意表单征求你的同意。你可以随时在本 App 的设置 → 隐私选项 中修改。
-
-详见 [Google 如何使用来自使用其服务的网站或应用的信息](https://policies.google.com/technologies/partner-sites?hl=zh-CN) 和 [Google 隐私权政策](https://policies.google.com/privacy?hl=zh-CN)。
 
 ### App 内购买
 
@@ -110,7 +84,7 @@ Amochiroom（以下简称「本 App」）由 Yingquan Lin 开发。本政策说�
 
 ### 儿童
 
-本 App 不面向 13 岁以下儿童，我们不会在知情的情况下收集儿童的个人信息。
+本 App 不会在知情的情况下收集任何人（包括 13 岁以下儿童）的信息。
 
 ### 政策变更
 
