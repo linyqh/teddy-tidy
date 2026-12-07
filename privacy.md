@@ -6,19 +6,34 @@ title: Privacy Policy
 
 [中文](#中文)
 
-Effective date: November 26, 2026
+Effective date: December 7, 2026 (from app version 1.0.1)
 
 Teddy Tidy ("the app") is developed by Yingquan Lin. This policy explains what happens to your information when you use the app.
 
-## We do not collect your data
+## Summary
 
-- The app has no accounts, no ads, no analytics and no tracking.
-- The app contains no third-party SDKs.
-- We do not run any servers. We do not collect, store, share or sell any personal information.
+- The app has no accounts and shows no ads.
+- We do not run any servers and never see your name, email, contacts, photos or location.
+- From version 1.0.1 the app contains one third-party SDK, the TikTok App Events SDK, used only to measure which TikTok ads lead to installs (see below).
+
+## TikTok App Events SDK (ad measurement)
+
+We advertise the app on TikTok. To learn which ads bring new players, the app includes the [TikTok App Events SDK](https://github.com/tiktok/tiktok-business-ios-sdk), provided by TikTok. When you open the app it sends TikTok:
+
+- app events: that the app was installed and opened, and when;
+- device information: device model, iOS version, language, time zone, app version and IP address;
+- device identifiers: the identifier for vendors (IDFV), and the advertising identifier (IDFA) **only if you allow tracking**;
+- crash information about the SDK itself.
+
+It does not send your game progress, purchases, Game Center data or anything you type.
+
+**Your choice.** On first launch iOS asks whether to allow the app to track you. If you choose "Ask App Not to Track", the IDFA is never shared and TikTok only receives Apple's anonymous SKAdNetwork attribution. You can change this any time in Settings › Privacy & Security › Tracking. The game works the same either way.
+
+TikTok processes this data under the [TikTok Privacy Policy](https://www.tiktok.com/legal/privacy-policy) and its [Business Products Terms](https://ads.tiktok.com/i18n/official/policy/business-products-terms). We do not sell your data.
 
 ## Data stored on your device
 
-Your game progress (levels, stars, best times, coins, boosters, hearts, daily streak, collection album) and your settings (sound, music, haptics) are saved only on your device. This data never leaves your device and is removed when you delete the app.
+Your game progress (levels, stars, best times, coins, boosters, hearts, daily streak, collection album) and your settings (sound, music, haptics) are saved only on your device. This data is never sent to us or to TikTok and is removed when you delete the app.
 
 ## In-app purchases
 
@@ -38,7 +53,7 @@ If you choose to share analytics with app developers in your device settings, Ap
 
 ## Children
 
-The app does not knowingly collect any information from anyone, including children under 13.
+The app is not directed at children under 13 and we do not knowingly collect their information.
 
 ## Changes
 
@@ -52,19 +67,34 @@ Questions about this policy: [linyingquan@laien.io](mailto:linyingquan@laien.io)
 
 ## 中文
 
-生效日期：2026 年 11 月 26 日
+生效日期：2026 年 12 月 7 日（适用于 1.0.1 及以后版本）
 
 Teddy Tidy（以下简称「本 App」）由 Yingquan Lin 开发。本政策说明你使用本 App 时你的信息会如何处理。
 
-### 我们不收集你的数据
+### 概述
 
-- 本 App 没有账号、没有广告、没有统计分析，也不跟踪你。
-- 本 App 不包含任何第三方 SDK。
-- 我们没有任何服务器，不收集、不存储、不分享、不出售任何个人信息。
+- 本 App 没有账号，也不展示广告。
+- 我们没有任何服务器，看不到你的姓名、邮箱、通讯录、照片或位置。
+- 从 1.0.1 版起，本 App 包含一个第三方 SDK：TikTok App Events SDK，仅用于衡量哪些 TikTok 广告带来了安装（见下文）。
+
+### TikTok App Events SDK（广告效果衡量）
+
+我们在 TikTok 上投放本 App 的广告。为了知道哪些广告带来了新玩家，本 App 集成了 TikTok 提供的 [TikTok App Events SDK](https://github.com/tiktok/tiktok-business-ios-sdk)。打开 App 时，它会向 TikTok 发送：
+
+- App 事件：App 已安装、已打开，以及时间；
+- 设备信息：设备型号、iOS 版本、语言、时区、App 版本和 IP 地址；
+- 设备标识符：供应商标识符（IDFV），以及**仅在你允许跟踪时**的广告标识符（IDFA）；
+- SDK 自身的崩溃信息。
+
+它不会发送你的游戏进度、购买记录、Game Center 数据或你输入的任何内容。
+
+**你的选择。** 首次启动时 iOS 会询问是否允许本 App 跟踪你。如果选择「要求 App 不跟踪」，IDFA 不会被分享，TikTok 只会收到 Apple 匿名的 SKAdNetwork 归因数据。你可以随时在「设置 › 隐私与安全性 › 跟踪」中更改，选哪一项游戏都一样。
+
+TikTok 依据 [TikTok 隐私政策](https://www.tiktok.com/legal/privacy-policy) 和 [商业产品条款](https://ads.tiktok.com/i18n/official/policy/business-products-terms) 处理这些数据。我们不出售你的数据。
 
 ### 保存在你设备上的数据
 
-游戏进度（关卡、星级、最佳用时、金币、道具、体力、每日挑战连续天数、图鉴）和设置（音效、音乐、震动）只保存在你的设备上，不会离开设备，删除 App 后随之删除。
+游戏进度（关卡、星级、最佳用时、金币、道具、体力、每日挑战连续天数、图鉴）和设置（音效、音乐、震动）只保存在你的设备上，不会发送给我们或 TikTok，删除 App 后随之删除。
 
 ### App 内购买
 
@@ -84,7 +114,7 @@ Teddy Tidy（以下简称「本 App」）由 Yingquan Lin 开发。本政策说�
 
 ### 儿童
 
-本 App 不会在知情的情况下收集任何人（包括 13 岁以下儿童）的信息。
+本 App 不面向 13 岁以下儿童，我们不会在知情的情况下收集他们的信息。
 
 ### 政策变更
 
